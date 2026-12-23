@@ -1,0 +1,31 @@
+source             D1       D2       D3
+n             106.067  182.667  174.200
+support_xbar  106.087  212.815   76.892
+support_av    116.212  256.197   94.786
+top_xbar        0.020    0.011    0.028
+top_av          0.011    0.006    0.012
+tv_xbar_av      0.148    0.201    0.228
+S_fp           81.346   83.659   82.799
+S_av           81.328   83.445   82.542
+S_random       78.412   80.735   77.228
+H_fp           58.198   81.987  101.663
+H_av           59.758   86.603  108.232
+H_random       74.971  111.004  153.748
+all replicates:
+n               154.311
+support_xbar    131.931
+support_av      155.732
+top_xbar          0.020
+top_av            0.009
+tv_xbar_av        0.192
+S_fp             82.601
+S_av             82.438
+S_random         78.791
+H_fp             80.616
+H_av             84.864
+H_random        113.241
+metric    X        Y  mean_diff  replicates_x_better   p_wilcoxon       p_holm
+     S S_fp     S_av   0.163199                   29 3.195887e-02 3.195887e-02
+     S S_av S_random   3.646734                   45 5.684342e-14 2.273737e-13
+     H H_fp     H_av  -4.248519                   43 6.339823e-09 1.553343e-08
+     H H_av H_random -28.376667                   45 5.177809e-09 1.553343e-08

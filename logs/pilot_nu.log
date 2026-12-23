@@ -1,0 +1,8 @@
+mean S of 200 random timetables (A, B, C): [np.float64(87.42), np.float64(87.84), np.float64(82.48)]
+nu | S of the argmax rounding / mean S of 100 randomized roundings (ASV-FP outer iterations), per instance | mean of the three mean S
+1.00 |  77.11 /  89.04 (3 its, conv 1) |  82.84 /  90.14 (3 its, conv 1) |  74.77 /  88.17 (10 its, conv 1) | 89.116
+0.50 |  81.02 /  89.29 (5 its, conv 1) |  85.49 /  90.34 (8 its, conv 1) |  82.55 /  88.19 (4 its, conv 1) | 89.272
+0.30 |  83.27 /  89.25 (4 its, conv 1) |  85.11 /  90.23 (4 its, conv 1) |  83.33 /  88.22 (4 its, conv 1) | 89.231
+0.20 |  82.06 /  89.32 (3 its, conv 1) |  85.94 /  90.29 (4 its, conv 1) |  83.15 /  88.23 (4 its, conv 1) | 89.282
+0.10 |  82.14 /  89.33 (3 its, conv 1) |  86.49 /  90.25 (3 its, conv 1) |  83.49 /  88.36 (3 its, conv 1) | 89.313
+0.05 |  83.27 /  89.31 (3 its, conv 1) |  86.18 /  90.26 (3 its, conv 1) |  83.61 /  88.29 (3 its, conv 1) | 89.286

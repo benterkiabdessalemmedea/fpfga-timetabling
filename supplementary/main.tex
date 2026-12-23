@@ -1,0 +1,169 @@
+%  Manuscript prepared for submission to the Journal of Heuristics (Springer Nature).
+%  Content files are in sections/ and tables/. Compile with:
+%      pdflatex main.tex ; pdflatex main.tex ; pdflatex main.tex
+%  (the reference list is typed in sections/12_references.tex, so no BibTeX run is needed).
+%  Layout: single column, author-year citations in parentheses, decimal headings to three levels,
+%  Statements and Declarations before the references, as in the journal's instructions for authors.
+%  The Springer Nature LaTeX template is not required at first submission; to move the text to it,
+%  replace the preamble and the title block (see README_LATEX.md) and keep the \input lines.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{graphicx,xcolor,booktabs,array,tabularx,float,enumitem,setspace}
+\usepackage[labelfont=bf,labelsep=space,font=small,justification=raggedright,singlelinecheck=false]{caption}
+\usepackage[authoryear,round,sort]{natbib}
+\usepackage{titlesec}
+\usepackage{xurl}
+\usepackage{xltabular}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black,pdfborder={0 0 0},
+  pdftitle={Supplementary Material: A Set-Valued Fixed-Point Guided Forced Genetic Algorithm for University Timetabling},
+  pdfauthor={Mohamed Yassine Hayi, Abdessalem Benterki},
+  pdfkeywords={university timetabling, forced genetic algorithm, set-valued fixed-point method, generalized equations, randomized rounding, budget-matched comparison}]{hyperref}
+
+\bibpunct[, ]{(}{)}{;}{a}{}{,}
+\captionsetup[figure]{name=Fig.}
+\linespread{1.08}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlist[itemize]{itemsep=2pt,topsep=4pt}
+\setlist[enumerate]{itemsep=2pt,topsep=4pt}
+
+% ---------- headings: decimal numbering, three levels ----------
+\titleformat{\section}{\large\bfseries}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\itshape}{\thesubsubsection}{0.7em}{}
+\titlespacing*{\section}{0pt}{2.0ex plus 0.5ex minus 0.2ex}{1.1ex plus 0.2ex}
+\titlespacing*{\subsection}{0pt}{1.7ex plus 0.4ex minus 0.2ex}{0.9ex plus 0.2ex}
+\titlespacing*{\subsubsection}{0pt}{1.5ex plus 0.4ex minus 0.2ex}{0.8ex plus 0.2ex}
+
+% ---------- theorem-like environments (separate counters) ----------
+\theoremstyle{plain}
+\newtheorem{Theorem}{Theorem}
+\newtheorem{Lemma}{Lemma}
+\newtheorem{Proposition}{Proposition}
+\newtheorem{Corollary}{Corollary}
+\theoremstyle{definition}
+\newtheorem{Definition}{Definition}
+\newtheorem{Remark}{Remark}
+
+% ---------- local commands ----------
+\newenvironment{meq}{\begin{equation}}{\end{equation}}
+\newenvironment{adjustwidth}[2]{}{}
+\newlength{\extralength}\setlength{\extralength}{0pt}
+\newcommand{\fulllength}{\textwidth}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prob}{\Pr}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ind}[1]{\mathbf{1}\!\left[#1\right]}
+\newcommand{\FPFGA}{FP-FGA}
+\newcommand{\ASVFP}{ASV-FP}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\DeclareMathOperator{\proj}{proj}
+\DeclareMathOperator{\diag}{diag}
+\input{tables/macros_verify}
+\newcommand{\algline}[2]{\par\noindent\hangindent=1.8em\hangafter=1\makebox[1.8em][l]{#1}#2\par}
+\newcommand{\algsub}[2]{\par\noindent\hangindent=3.6em\hangafter=1\hspace*{1.8em}\makebox[1.8em][l]{#1}#2\par}
+\floatstyle{plaintop}
+\newfloat{listing}{htbp}{lol}
+\floatstyle{plain}
+\floatname{listing}{Algorithm}
+
+% ---------- title block ----------
+\title{\bfseries A Set-Valued Fixed-Point Guided Forced Genetic Algorithm for University Timetabling: Analysis and Budget-Matched Evaluation}
+\author{}
+\date{}
+
+
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thetable}{S\arabic{table}}
+\begin{document}
+\pagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Supplementary Material\par}
+\vspace{0.8em}
+{\large A Set-Valued Fixed-Point Guided Forced Genetic Algorithm for University Timetabling: Analysis and Budget-Matched Evaluation\par}
+\vspace{0.8em}
+Mohamed Yassine Hayi and Abdessalem Benterki\\
+{\small Department of Mathematics and Computer Science, Medea University, M\'ed\'ea, Algeria}
+\end{center}
+\vspace{0.6em}
+
+This document accompanies the article and is kept with the code, the instance files and the outputs in the public repository named in its Data availability statement. It gives the details of the experimental design (Section~S1), the input tables, the files and the commands that reproduce the results (Section~S2), and the parameter values chosen by the tuning and the metrics of the gene classifier in each fold (Section~S3). References to sections, tables and equations of the article carry the words ``of the article''.
+
+\section{Details of the Experimental Design}\label{sup:design}
+
+\textbf{Source tables and generator.} The script \texttt{build\_\allowbreak real\_\allowbreak tables.py} reads the two timetables (columns module, type, section, group, identifier, instructor) and writes each source as three tables. For every session it takes from the timetable the type (course: lecture; dw: tutorial; pw: laboratory session), the section (used as the level: S1 to S3 for D1, S1 to S8 for D2 and D3), the student groups and the instructor. The groups are those of the section for a lecture and the group of the row otherwise; they are named by section and group, so that groups of different sections are distinct. The required room type is laboratory for laboratory sessions and classroom otherwise. Section labels that differ only in case are merged. The timetables contain no sizes, rooms or availabilities, and the script generates them (seed 2026; keys 11, 12 and 13 for D1, D2 and D3): a size of 50 to 119 students for a lecture and of 15 to 35 otherwise, rooms that alternate between classroom and laboratory with capacities drawn uniformly from 30 to 129, and, for each instructor--slot pair, observation with probability 0.95 and, if observed, unavailability with probability 0.15 (0.30 for D3). If the largest classroom (or laboratory) cannot hold the largest session that needs one, its capacity is raised to that size, so that every session has a suitable room; this changed one room of D1 (110 to 116) and one room of D2 (115 to 119). Three fully generated instances (function \texttt{make\_\allowbreak synthetic\_\allowbreak tables}, generator keys 101, 102 and 106) were used in a pilot to set the load level $\nu$ of the relaxation (Section~4.8 of the article); no replicate of this study comes from them.
+
+\textbf{Cleaning rules.} Missing availability and missing session sizes are imputed with the rules
+\begin{meq}\label{eq:avail}
+a_{j,t}=\begin{cases}a^{\mathrm{obs}}_{j,t}, & (j,t)\in\mathcal{O}\\ 1, & \text{otherwise}\end{cases},\qquad u_{j,t}=1-a_{j,t},
+\end{meq}
+where $j$ indexes instructors, $t$ indexes slots, $\mathcal{O}$ is the set of observed (instructor, slot) pairs and $a^{\mathrm{obs}}$ is the recorded availability (1 = available); and
+\begin{meq}\label{eq:size}
+\mathrm{size}_i=\begin{cases}\mathrm{size}^{\mathrm{obs}}_i, & \text{if recorded}\\ \operatorname{median}\{\mathrm{size}^{\mathrm{obs}}_{i'}:\ \mathrm{type}(i')=\mathrm{type}(i)\}, & \text{otherwise}\end{cases}
+\end{meq}
+where $i$ and $i'$ index sessions. Duplicate session identifiers and rows without groups, instructor or room type are removed, and the script logs every removal.
+
+\textbf{Classifier metrics.} The gene classifier is evaluated with
+\begin{meq}\label{eq:acc}
+\mathrm{Acc}=\frac{TP+TN}{TP+TN+FP+FN},\qquad \mathrm{Prec}=\frac{TP}{TP+FP},\qquad \mathrm{Rec}=\frac{TP}{TP+FN},
+\end{meq}
+\begin{meq}\label{eq:f1}
+F_1=\frac{2\,\mathrm{Prec}\cdot\mathrm{Rec}}{\mathrm{Prec}+\mathrm{Rec}},\qquad
+\mathrm{AUC}=\frac{1}{N^{+}N^{-}}\sum_{i:\,y_i=1}\ \sum_{j:\,y_j=0}\Big(\ind{\hat y_i>\hat y_j}+\tfrac{1}{2}\ind{\hat y_i=\hat y_j}\Big),
+\end{meq}
+where $TP$, $TN$, $FP$ and $FN$ are true positives, true negatives, false positives and false negatives, and $N^{+}$ and $N^{-}$ count the positive and negative genes.
+
+\section{Inputs, Files and Commands}\label{sup:run}
+
+\textbf{Input tables.} Each source is a folder with three tables, \texttt{sessions.csv} (session\_id, groups separated by semicolons, instructor, size, room\_type, level, session\_type and, optionally, module), \texttt{rooms.csv} (room\_id, type, capacity) and, optionally, \texttt{availability.csv} (instructor, slot from 0 to 29, available 0 or 1). The folders of D1, D2 and D3 are written by \texttt{build\_\allowbreak real\_\allowbreak tables.py}; a file \texttt{PROVENANCE.txt} in each gives the SHA-256 of the timetable that was read. A marker file \texttt{SYNTHETIC.txt} makes the script label its output as coming from generated demonstration data; the folders of D1, D2 and D3 do not contain it. Another calendar than 5 days $\times$ 6 slots is passed in a JSON file with \texttt{--config} (keys \texttt{days} and \texttt{slots\_\allowbreak per\_\allowbreak day}).
+
+\textbf{Files of the repository.}
+\begin{itemize}
+\item[] \texttt{fpfga\_\allowbreak timetabling\_\allowbreak cv.py}: loader, objective, the fourteen algorithms, Stage~1, cross-validation, tests and a self-test;
+\item[] \texttt{make\_\allowbreak article\_\allowbreak outputs\_\allowbreak fpfga.py}: tables and figures from the output files (option \texttt{--pdf-dir} writes the vector figures of the article), with a check file;
+\item[] \texttt{build\_\allowbreak real\_\allowbreak tables.py}: the three input tables of D1, D2 and D3 from the two timetables;
+\item[] \texttt{seed\_\allowbreak diagnostics.py}: the diagnostics of the starting distributions (Table~12 of the article);
+\item[] \texttt{verify\_\allowbreak propositions.py}: the numerical check of Section~5.2.2 of the article (about 50 s);
+\item[] \texttt{pilot/\allowbreak pilot\_\allowbreak nu.py}: the pilot for the load level $\nu$;
+\item[] the two timetables (\texttt{data/\allowbreak real\_\allowbreak sources/\allowbreak raw}), the input tables of the three sources (\texttt{data/\allowbreak real\_\allowbreak sources}) and all outputs (\texttt{outputs/}, \texttt{logs/});
+\item[] \texttt{article/}: the LaTeX source of the article with its tools (\texttt{tools/\allowbreak build\_\allowbreak tables.py} writes the tables from the output files, including the two tables of Section~S3); \texttt{supplementary/}: this document; \texttt{literature/}: the reading log of the references.
+\end{itemize}
+
+\textbf{Commands} (run from the folder \texttt{code}).
+\begin{verbatim}
+python fpfga_timetabling_cv.py --selftest
+python build_real_tables.py --raw ../data/real_sources/raw \
+       --out ../data/real_sources
+python fpfga_timetabling_cv.py --source D1=../data/real_sources/D1 \
+       D2=../data/real_sources/D2 D3=../data/real_sources/D3 \
+       --out out_study --workers 2
+python make_article_outputs_fpfga.py --out out_study \
+       --data ../data/real_sources --dest article_outputs \
+       --pdf-dir article_outputs/pdf
+python seed_diagnostics.py --out out_study --data ../data/real_sources
+python verify_propositions.py --source D1 \
+       --out out_study/verify_propositions
+\end{verbatim}
+\textbf{Checks of the pipeline.} To check that interrupting and resuming an execution does not change the results, we ran the smoke configuration of the script (140 runs) on generated demonstration tables with one and with two workers and after deleting and recomputing two of its five fold checkpoints; the run-level results were identical except for wall-clock time. The aggregation of Table~7 of the article by the article script matched the pipeline's own table in 70 of 70 cells.
+
+The software versions are Python 3.13, NumPy 2.5.3, pandas 3.0.5, SciPy 1.18.1, scikit-learn 1.9.1 and matplotlib 3.11.2. The full execution took about 1,570 s of recorded compute time with two workers.
+
+\section{Tuned Parameters and Classifier Metrics}\label{sup:tuned}
+
+The gene classifier is defined in Section~4.7 of the article. Table~\ref{tab:tuned} lists the values selected by the nested tuning in the five folds. The smallest value of the grid was chosen in all five folds for SA and SA-S ($\vartheta_0=0.02$), for MA ($c=0.5$), for LNS ($\rho_L=0.02$) and, for the forced-operator algorithms FGA, FGA-V, FGA-V-S, FP-FGA and AV-FGA, for the share $P=0.15$ (GFGA: in four folds, with $P=0.25$ in the fifth); since the grid has no smaller value, we cannot say whether still smaller values would have been preferred. The tuning used six training replicates, one run each, at half the budget, and its choices are correspondingly noisy (GA chose $c=1.0$ in four folds and $c=2.0$ in one; GA-S chose $c=0.5$ in three folds and $c=1.0$ in two).
+
+\input{tables/tab_tuned}
+
+The gene classifier of GFGA (Section~4.7 of the article), trained on the labelled genes of the training replicates of each fold and evaluated on the held-out replicates, reached an accuracy of $0.935\pm0.007$ and an AUC of $0.9809\pm0.0024$ (Table~\ref{tab:clf}). The share of genes labelled as improvable was between 0.262 and 0.275 on the held-out replicates, so the accuracy is well above the 0.725 to 0.738 of a classifier that always answers no. The labelling of the genes costs evaluations that are charged to no algorithm. Two kinds of offline computation therefore stand outside the budget $B$: this labelling for GFGA, and Stage~1 for the four algorithms that use $\bar x$ (SA-S, GA-S, FGA-V-S and FP-FGA).
+
+\input{tables/tab_clf}
+\end{document}

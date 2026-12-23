@@ -1,0 +1,124 @@
+Module,Type,Section,Groupe,id,Enseignant
+Analyse 1,course,Section1,*,a1,ens1
+Algèbre 1,course,Section1,*,a21,ens12
+Algorithmique et structure de données 1,course,Section1,*,a41,ens19
+Structure machine 1,course,Section1,*,a78,ens32
+Terminologie Scientifique et expression écrite,course,Section1,*,a98,ens37
+Langue étrangère 1,course,Section1,*,a101,ens38
+Physique 1,course,Section1,*,a104,ens39
+Analyse 1,course,Section2,*,a2,ens1
+Algèbre 1,course,Section2,*,a22,ens12
+Algorithmique et structure de données 1,course,Section2,*,a42,ens20
+Structure machine 1,course,Section2,*,a79,ens32
+Terminologie Scientifique et expression écrite,course,Section2,*,a99,ens37
+Langue étrangère 1,course,Section2,*,a102,ens38
+Physique 1,course,Section2,*,a105,ens39
+Analyse 1,course,Section3,*,a3,ens2
+Algèbre 1,course,Section3,*,a23,ens13
+Algorithmique et structure de données 1,course,Section3,*,a43,ens21
+Structure machine 1,course,Section3,*,a80,ens32
+Terminologie Scientifique et expression écrite,course,Section3,*,a100,ens37
+Langue étrangère 1,course,Section3,*,a103,ens38
+Physique 1,course,Section3,*,a106,ens40
+Analyse 1,dw,Section1,I1,a4,ens3
+Algèbre 1,dw,Section1,I1,a24,ens12
+Algorithmique et structure de données 1,dw,Section1,I1,a44,ens22
+Algorithmique et structure de données 1,pw,Section1,I1,a61,ens26
+Structure machine 1,dw,Section1,I1,a81,ens33
+Physique 1,dw,Section1,I1,a107,ens41
+Analyse 1,dw,Section2,I10,a13,ens7
+Algèbre 1,dw,Section2,I10,a33,ens17
+Algorithmique et structure de données 1,dw,Section2,I10,a53,ens23
+Algorithmique et structure de données 1,pw,Section2,I10,a70,ens29
+Structure machine 1,dw,Section2,I10,a90,ens32
+Physique 1,dw,Section2,I10,a116,ens46
+Analyse 1,dw,Section2,I11,a14,ens3
+Algèbre 1,dw,Section2,I11,a34,ens13
+Algorithmique et structure de données 1,dw,Section2,I11,a54,ens25
+Algorithmique et structure de données 1,pw,Section2,I11,a71,ens28
+Structure machine 1,dw,Section2,I11,a91,ens32
+Physique 1,dw,Section2,I11,a117,ens45
+Analyse 1,dw,Section2,I12,a15,ens1
+Algèbre 1,dw,Section2,I12,a35,ens13
+Algorithmique et structure de données 1,dw,Section2,I12,a55,ens25
+Algorithmique et structure de données 1,pw,Section2,I12,a72,ens28
+Structure machine 1,dw,Section2,I12,a92,ens32
+Physique 1,dw,Section2,I12,a118,ens43
+Analyse 1,dw,Section1,I2,a5,ens4
+Algèbre 1,dw,Section1,I2,a25,ens12
+Algorithmique et structure de données 1,dw,Section1,I2,a45,ens22
+Algorithmique et structure de données 1,pw,Section1,I2,a62,ens28
+Structure machine 1,dw,Section1,I2,a82,ens32
+Physique 1,dw,Section1,I2,a108,ens42
+Analyse 1,dw,Section1,I3,a6,ens3
+Algèbre 1,dw,Section1,I3,a26,ens13
+Algorithmique et structure de données 1,dw,Section1,I3,a46,ens22
+Algorithmique et structure de données 1,pw,Section1,I3,a63,ens29
+Structure machine 1,dw,Section1,I3,a83,ens32
+Physique 1,dw,Section1,I3,a109,ens42
+Analyse 1,dw,Section1,I4,a7,ens5
+Algèbre 1,dw,Section1,I4,a27,ens14
+Algorithmique et structure de données 1,dw,Section1,I4,a47,ens22
+Algorithmique et structure de données 1,pw,Section1,I4,a64,ens29
+Structure machine 1,dw,Section1,I4,a84,ens34
+Physique 1,dw,Section1,I4,a110,ens43
+Analyse 1,dw,Section1,I5,a8,ens6
+Algèbre 1,dw,Section1,I5,a28,ens15
+Algorithmique et structure de données 1,dw,Section1,I5,a48,ens23
+Algorithmique et structure de données 1,pw,Section1,I5,a65,ens30
+Structure machine 1,dw,Section1,I5,a85,ens32
+Physique 1,dw,Section1,I5,a111,ens44
+Analyse 1,dw,Section1,I6,a9,ens7
+Algèbre 1,dw,Section1,I6,a29,ens13
+Algorithmique et structure de données 1,dw,Section1,I6,a49,ens24
+Algorithmique et structure de données 1,pw,Section1,I6,a66,ens31
+Structure machine 1,dw,Section1,I6,a86,ens32
+Physique 1,dw,Section1,I6,a112,ens45
+Analyse 1,dw,Section2,I7,a10,ens4
+Algèbre 1,dw,Section2,I7,a30,ens15
+Algorithmique et structure de données 1,dw,Section2,I7,a50,ens23
+Algorithmique et structure de données 1,pw,Section2,I7,a67,ens30
+Structure machine 1,dw,Section2,I7,a87,ens34
+Physique 1,dw,Section2,I7,a113,ens45
+Analyse 1,dw,Section2,I8,a11,ens8
+Algèbre 1,dw,Section2,I8,a31,ens16
+Algorithmique et structure de données 1,dw,Section2,I8,a51,ens22
+Algorithmique et structure de données 1,pw,Section2,I8,a68,ens30
+Structure machine 1,dw,Section2,I8,a88,ens33
+Physique 1,dw,Section2,I8,a114,ens44
+Analyse 1,dw,Section2,I9,a12,ens5
+Algèbre 1,dw,Section2,I9,a32,ens12
+Algorithmique et structure de données 1,dw,Section2,I9,a52,ens23
+Algorithmique et structure de données 1,pw,Section2,I9,a69,ens26
+Structure machine 1,dw,Section2,I9,a89,ens35
+Physique 1,dw,Section2,I9,a115,ens41
+Analyse 1,dw,Section3,M1,a16,ens2
+Algèbre 1,dw,Section3,M1,a36,ens15
+Algorithmique et structure de données 1,dw,Section3,M1,a56,ens24
+Algorithmique et structure de données 1,pw,Section3,M1,a73,ens28
+Structure machine 1,dw,Section3,M1,a93,ens32
+Physique 1,dw,Section3,M1,a119,ens40
+Analyse 1,dw,Section3,M2,a17,ens9
+Algèbre 1,dw,Section3,M2,a37,ens15
+Algorithmique et structure de données 1,dw,Section3,M2,a57,ens26
+Algorithmique et structure de données 1,pw,Section3,M2,a74,ens27
+Structure machine 1,dw,Section3,M2,a94,ens33
+Physique 1,dw,Section3,M2,a120,ens40
+Analyse 1,dw,Section3,M3,a18,ens10
+Algèbre 1,dw,Section3,M3,a38,ens15
+Algorithmique et structure de données 1,dw,Section3,M3,a58,ens27
+Algorithmique et structure de données 1,pw,Section3,M3,a75,ens31
+Structure machine 1,dw,Section3,M3,a95,ens35
+Physique 1,dw,Section3,M3,a121,ens40
+Analyse 1,dw,Section3,M4,a19,ens11
+Algèbre 1,dw,Section3,M4,a39,ens18
+Algorithmique et structure de données 1,dw,Section3,M4,a59,ens23
+Algorithmique et structure de données 1,pw,Section3,M4,a76,ens28
+Structure machine 1,dw,Section3,M4,a96,ens36
+Physique 1,dw,Section3,M4,a122,ens40
+Analyse 1,dw,Section3,M5,a20,ens3
+Algèbre 1,dw,Section3,M5,a40,ens18
+Algorithmique et structure de données 1,dw,Section3,M5,a60,ens23
+Algorithmique et structure de données 1,pw,Section3,M5,a77,ens30
+Structure machine 1,dw,Section3,M5,a97,ens36
+Physique 1,dw,Section3,M5,a123,ens40

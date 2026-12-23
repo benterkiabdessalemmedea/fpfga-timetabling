@@ -1,0 +1,15 @@
+D1: sessions without a suitable room in the source 0; in any replicate 0
+D2: sessions without a suitable room in the source 0; in any replicate 0
+D3: sessions without a suitable room in the source 0; in any replicate 0
+Stage 1: converged 90 of 90; largest sup-norm gap between the Newton and the ASV-FP solution 2.29e-11; largest final residual 8.90e-11
+time of one SA evaluation (incl. its move): 29.4 microseconds; ASV-FP solve 8.59 s = 292,236 evaluations; by source D1: 81,751, D2: 520,498, D3: 274,460
+Table 6 re-aggregation vs tables.md: 70 of 70 cells identical (3 decimals)
+Wilcoxon-Holm vs fold-level t-test at alpha=0.05: 29 of 32 decisions agree
+  differ: S GA-S vs GA: Holm p=0.1, raw Wilcoxon p=0.00912, t p=0.04
+  differ: S FGA-V-S vs FGA-V: Holm p=0.57, raw Wilcoxon p=0.057, t p=0.022
+  differ: A FP-FGA vs BBF: Holm p=0.0148, raw Wilcoxon p=0.00297, t p=0.0737
+smallest raw Wilcoxon p: 5.68e-14
+replicates 45; exact two-sided minimum of the Wilcoxon p for n=45: 5.68e-14
+classifier: positive rate on held-out genes 0.262 to 0.275
+mean S* at the full budget: RS 88.653, SA 99.926, GA 99.813, MA 99.811, LNS 99.811, BBF 99.055, FGA 99.451, FGA-V 99.800, GFGA 99.766, SA-S 99.926, GA-S 99.844, FGA-V-S 99.845, FP-FGA 99.784, AV-FGA 99.824
+mean S* at the first checkpoint (5% of B): RS 87.124, SA 98.666, GA 94.103, MA 92.523, LNS 94.488, BBF 96.073, FGA 90.584, FGA-V 92.296, GFGA 93.303, SA-S 98.882, GA-S 96.327, FGA-V-S 93.715, FP-FGA 93.848, AV-FGA 94.036

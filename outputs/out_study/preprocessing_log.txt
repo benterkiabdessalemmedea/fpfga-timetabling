@@ -1,0 +1,6 @@
+D1: 123 rows read, 123 sessions kept
+D1: 0 missing sizes imputed (Eq. A2)
+D2: 208 rows read, 208 sessions kept
+D2: 0 missing sizes imputed (Eq. A2)
+D3: 208 rows read, 208 sessions kept
+D3: 0 missing sizes imputed (Eq. A2)

@@ -1,0 +1,4 @@
+Source D1: sessions, types, sections, groups and instructors from Data1.csv (sha256 0c164ad27fae3bb2057314c8f60f53680da1c3d2494fa99befac5bfd7df2b060).
+Generated (seed 2026, key 11): session sizes, 10 rooms and their capacities, instructor availability (15% of the observed pairs unavailable).
+123 sessions, 17 student groups, 46 instructors, 10 rooms.
+Adjustment: capacity of R6 (classroom) raised from 110 to 116.

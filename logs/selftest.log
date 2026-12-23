@@ -1,0 +1,26 @@
+self-test (synthetic data only)
+  objective vs independent implementation on 200 random solutions: max |dS| = 0.00e+00, H equal: True
+  n=208, P=0.35: |G|=72, L=36, A=12, cost per parent L*A+1 = 433 (expected 433)
+  forced_operator on n=208, P=0.35 used 433 evaluations (expected 433), returned 2 candidates
+  one FGA generation: 60 + 3*433 = 1359 evaluations, operator share 95.6% (expected 1,359 and 96%)
+  operator share over n in [86, 208] and P in the grid: min 78.5%, max 96.9%
+  RS    : evaluations used 1200, best S 94.23, anytime trace monotone: True
+  SA    : evaluations used 1200, best S 98.50, anytime trace monotone: True
+  GA    : evaluations used 1200, best S 98.50, anytime trace monotone: True
+  MA    : evaluations used 1200, best S 97.58, anytime trace monotone: True
+  LNS   : evaluations used 1200, best S 98.50, anytime trace monotone: True
+  BBF   : evaluations used 1200, best S 98.50, anytime trace monotone: True
+  FGA   : evaluations used 1200, best S 97.38, anytime trace monotone: True
+  FGA-V : evaluations used 1200, best S 98.50, anytime trace monotone: True
+  GFGA  : evaluations used 1200, best S 98.50, anytime trace monotone: True
+  SA-S  : evaluations used 1200, best S 98.50, anytime trace monotone: True
+  GA-S  : evaluations used 1200, best S 98.19, anytime trace monotone: True
+  FGA-V-S: evaluations used 1200, best S 98.50, anytime trace monotone: True
+  FP-FGA: evaluations used 1200, best S 98.50, anytime trace monotone: True
+  AV-FGA: evaluations used 1200, best S 98.50, anytime trace monotone: True
+  relaxation at the vertices of C (50 timetables): cell overloads = clash excess E, c^T e = w u: True
+  Stage 1 on n=40: ASV-FP 3 outer iterations, Newton 5; residuals 2.9e-13 and 3.2e-13; xbar on the simplices; sup-norm gap between the solutions 6.6e-14: True
+  randomized rounding of one session, 20000 draws: max |frequency - xbar| = 0.0023 (limit 0.02)
+  availability prior: sums to 1 per session, zero on unavailable values: True
+  forced operator with relaxed pool on n=40, P=0.35 used 85 evaluations (expected 85)
+SELF-TEST PASSED

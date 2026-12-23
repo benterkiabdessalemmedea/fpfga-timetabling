@@ -1,0 +1,209 @@
+session_id,groups,instructor,size,room_type,level,session_type,module
+1,S1-I1;S1-I2;S1-I3;S1-I4;S1-I5;S1-I6,ens29,106,classroom,S1,lecture,Analyse 1
+2,S2-I7;S2-I8;S2-I9;S2-I10;S2-I11;S2-I12,ens29,51,classroom,S2,lecture,Analyse 1
+3,S3-M1;S3-M2;S3-M3;S3-M4;S3-M5,ens16,51,classroom,S3,lecture,Analyse 1
+4,S1-I1,ens30,31,classroom,S1,tutorial,Analyse 1
+5,S1-I2,ens31,16,classroom,S1,tutorial,Analyse 1
+6,S1-I3,ens17,27,classroom,S1,tutorial,Analyse 1
+7,S1-I4,ens19,31,classroom,S1,tutorial,Analyse 1
+8,S1-I5,ens18,31,classroom,S1,tutorial,Analyse 1
+9,S1-I6,ens19,27,classroom,S1,tutorial,Analyse 1
+10,S2-I7,ens52,19,classroom,S2,tutorial,Analyse 1
+11,S2-I8,ens68,17,classroom,S2,tutorial,Analyse 1
+12,S2-I9,ens26,32,classroom,S2,tutorial,Analyse 1
+13,S2-I10,ens18,31,classroom,S2,tutorial,Analyse 1
+14,S2-I11,ens75,16,classroom,S2,tutorial,Analyse 1
+15,S2-I12,ens52,24,classroom,S2,tutorial,Analyse 1
+16,S3-M1,ens26,35,classroom,S3,tutorial,Analyse 1
+17,S3-M2,ens20,33,classroom,S3,tutorial,Analyse 1
+18,S3-M3,ens32,18,classroom,S3,tutorial,Analyse 1
+19,S3-M4,ens17,29,classroom,S3,tutorial,Analyse 1
+20,S3-M5,ens78,19,classroom,S3,tutorial,Analyse 1
+21,S1-I1;S1-I2;S1-I3;S1-I4;S1-I5;S1-I6,ens55,99,classroom,S1,lecture,Algèbre 1
+22,S2-I7;S2-I8;S2-I9;S2-I10;S2-I11;S2-I12,ens55,56,classroom,S2,lecture,Algèbre 1
+23,S3-M1;S3-M2;S3-M3;S3-M4;S3-M5,ens72,92,classroom,S3,lecture,Algèbre 1
+24,S1-I1,ens56,15,classroom,S1,tutorial,Algèbre 1
+25,S1-I2,ens56,33,classroom,S1,tutorial,Algèbre 1
+26,S1-I3,ens67,29,classroom,S1,tutorial,Algèbre 1
+27,S1-I4,ens36,20,classroom,S1,tutorial,Algèbre 1
+28,S1-I5,ens68,32,classroom,S1,tutorial,Algèbre 1
+29,S1-I6,ens67,22,classroom,S1,tutorial,Algèbre 1
+30,S2-I7,ens69,27,classroom,S2,tutorial,Algèbre 1
+31,S2-I8,ens25,22,classroom,S2,tutorial,Algèbre 1
+32,S2-I9,ens57,31,classroom,S2,tutorial,Algèbre 1
+33,S2-I10,ens67,21,classroom,S2,tutorial,Algèbre 1
+34,S2-I11,ens67,21,classroom,S2,tutorial,Algèbre 1
+35,S2-I12,ens67,23,classroom,S2,tutorial,Algèbre 1
+36,S3-M1,ens69,23,classroom,S3,tutorial,Algèbre 1
+37,S3-M2,ens70,20,classroom,S3,tutorial,Algèbre 1
+38,S3-M3,ens17,21,classroom,S3,tutorial,Algèbre 1
+39,S3-M4,ens18,29,classroom,S3,tutorial,Algèbre 1
+40,S1-I1;S1-I2;S1-I3;S1-I4;S1-I5;S1-I6,ens40,97,classroom,S1,lecture,Algorithmique et structure de données 1
+41,S2-I7;S2-I8;S2-I9;S2-I10;S2-I11;S2-I12,ens1,75,classroom,S2,lecture,Algorithmique et structure de données 1
+42,S3-M1;S3-M2;S3-M3;S3-M4;S3-M5,ens64,54,classroom,S3,lecture,Algorithmique et structure de données 1
+43,S1-I1,ens50,29,classroom,S1,tutorial,Algorithmique et structure de données 1
+44,S1-I2,ens55,22,classroom,S1,tutorial,Algorithmique et structure de données 1
+45,S1-I3,ens62,27,classroom,S1,tutorial,Algorithmique et structure de données 1
+46,S1-I4,ens62,21,classroom,S1,tutorial,Algorithmique et structure de données 1
+47,S1-I5,ens21,15,classroom,S1,tutorial,Algorithmique et structure de données 1
+48,S1-I6,ens6,17,classroom,S1,tutorial,Algorithmique et structure de données 1
+49,S2-I7,ens21,31,classroom,S2,tutorial,Algorithmique et structure de données 1
+50,S2-I8,ens62,27,classroom,S2,tutorial,Algorithmique et structure de données 1
+51,S2-I9,ens22,29,classroom,S2,tutorial,Algorithmique et structure de données 1
+52,S2-I10,ens22,24,classroom,S2,tutorial,Algorithmique et structure de données 1
+53,S2-I11,ens82,26,classroom,S2,tutorial,Algorithmique et structure de données 1
+54,S2-I12,ens82,32,classroom,S2,tutorial,Algorithmique et structure de données 1
+55,S3-M1,ens6,28,classroom,S3,tutorial,Algorithmique et structure de données 1
+56,S3-M2,ens50,35,classroom,S3,tutorial,Algorithmique et structure de données 1
+57,S3-M3,ens6,21,classroom,S3,tutorial,Algorithmique et structure de données 1
+58,S3-M4,ens22,23,classroom,S3,tutorial,Algorithmique et structure de données 1
+59,S3-M5,ens23,17,classroom,S3,tutorial,Algorithmique et structure de données 1
+60,S1-I1,ens51,24,lab,S1,lab,Algorithmique et structure de données 1
+61,S1-I2,ens67,35,lab,S1,lab,Algorithmique et structure de données 1
+62,S1-I3,ens5,26,lab,S1,lab,Algorithmique et structure de données 1
+63,S1-I4,ens5,29,lab,S1,lab,Algorithmique et structure de données 1
+64,S1-I5,ens34,26,lab,S1,lab,Algorithmique et structure de données 1
+65,S1-I6,ens80,28,lab,S1,lab,Algorithmique et structure de données 1
+66,S2-I7,ens34,35,lab,S2,lab,Algorithmique et structure de données 1
+67,S2-I8,ens34,30,lab,S2,lab,Algorithmique et structure de données 1
+68,S2-I9,ens51,16,lab,S2,lab,Algorithmique et structure de données 1
+69,S2-I10,ens5,23,lab,S2,lab,Algorithmique et structure de données 1
+70,S2-I11,ens67,20,lab,S2,lab,Algorithmique et structure de données 1
+71,S2-I12,ens67,23,lab,S2,lab,Algorithmique et structure de données 1
+72,S3-M1,ens67,28,lab,S3,lab,Algorithmique et structure de données 1
+73,S3-M2,ens35,25,lab,S3,lab,Algorithmique et structure de données 1
+74,S3-M3,ens80,29,lab,S3,lab,Algorithmique et structure de données 1
+75,S3-M4,ens67,25,lab,S3,lab,Algorithmique et structure de données 1
+76,S3-M5,ens5,33,lab,S3,lab,Algorithmique et structure de données 1
+77,S1-I1;S1-I2;S1-I3;S1-I4;S1-I5;S1-I6,ens58,60,classroom,S1,lecture,Structure machine 1
+78,S2-I7;S2-I8;S2-I9;S2-I10;S2-I11;S2-I12,ens58,111,classroom,S2,lecture,Structure machine 1
+79,S3-M1;S3-M2;S3-M3;S3-M4;S3-M5,ens59,59,classroom,S3,lecture,Structure machine 1
+80,S1-I1,ens2,30,classroom,S1,tutorial,Structure machine 1
+81,S1-I2,ens59,22,classroom,S1,tutorial,Structure machine 1
+82,S1-I3,ens60,25,classroom,S1,tutorial,Structure machine 1
+83,S1-I4,ens6,32,classroom,S1,tutorial,Structure machine 1
+84,S1-I5,ens60,22,classroom,S1,tutorial,Structure machine 1
+85,S1-I6,ens61,18,classroom,S1,tutorial,Structure machine 1
+86,S2-I7,ens6,31,classroom,S2,tutorial,Structure machine 1
+87,S2-I8,ens2,24,classroom,S2,tutorial,Structure machine 1
+88,S2-I9,ens37,21,classroom,S2,tutorial,Structure machine 1
+89,S2-I10,ens61,29,classroom,S2,tutorial,Structure machine 1
+90,S2-I11,ens62,30,classroom,S2,tutorial,Structure machine 1
+91,S2-I12,ens62,21,classroom,S2,tutorial,Structure machine 1
+92,S3-M1,ens62,25,classroom,S3,tutorial,Structure machine 1
+93,S3-M2,ens3,22,classroom,S3,tutorial,Structure machine 1
+94,S3-M3,ens38,23,classroom,S3,tutorial,Structure machine 1
+95,S3-M4,ens53,15,classroom,S3,tutorial,Structure machine 1
+96,S3-M5,ens54,26,classroom,S3,tutorial,Structure machine 1
+97,S1-I1;S1-I2;S1-I3;S1-I4;S1-I5;S1-I6,ens79,72,classroom,S1,lecture,Terminologie Scientifique et expression écrite
+98,S2-I7;S2-I8;S2-I9;S2-I10;S2-I11;S2-I12,ens79,72,classroom,S2,lecture,Terminologie Scientifique et expression écrite
+99,S3-M1;S3-M2;S3-M3;S3-M4;S3-M5,ens80,64,classroom,S3,lecture,Terminologie Scientifique et expression écrite
+100,S1-I1;S1-I2;S1-I3;S1-I4;S1-I5;S1-I6,ens11,50,classroom,S1,lecture,Langue étrangère 1
+101,S2-I7;S2-I8;S2-I9;S2-I10;S2-I11;S2-I12,ens11,63,classroom,S2,lecture,Langue étrangère 1
+102,S3-M1;S3-M2;S3-M3;S3-M4;S3-M5,ens12,116,classroom,S3,lecture,Langue étrangère 1
+103,S1-I1;S1-I2;S1-I3;S1-I4;S1-I5;S1-I6,ens67,50,classroom,S1,lecture,Physique 1
+104,S2-I7;S2-I8;S2-I9;S2-I10;S2-I11;S2-I12,ens67,85,classroom,S2,lecture,Physique 1
+105,S3-M1;S3-M2;S3-M3;S3-M4;S3-M5,ens12,64,classroom,S3,lecture,Physique 1
+106,S1-I1,ens36,28,classroom,S1,tutorial,Physique 1
+107,S1-I2,ens73,25,classroom,S1,tutorial,Physique 1
+108,S1-I3,ens73,30,classroom,S1,tutorial,Physique 1
+109,S1-I4,ens1,27,classroom,S1,tutorial,Physique 1
+110,S1-I5,ens17,22,classroom,S1,tutorial,Physique 1
+111,S1-I6,ens45,19,classroom,S1,tutorial,Physique 1
+112,S2-I7,ens46,26,classroom,S2,tutorial,Physique 1
+113,S2-I8,ens18,26,classroom,S2,tutorial,Physique 1
+114,S2-I9,ens36,21,classroom,S2,tutorial,Physique 1
+115,S2-I10,ens63,18,classroom,S2,tutorial,Physique 1
+116,S2-I11,ens18,32,classroom,S2,tutorial,Physique 1
+117,S2-I12,ens2,30,classroom,S2,tutorial,Physique 1
+118,S3-M1,ens12,22,classroom,S3,tutorial,Physique 1
+119,S3-M2,ens12,27,classroom,S3,tutorial,Physique 1
+120,S3-M3,ens13,18,classroom,S3,tutorial,Physique 1
+121,S3-M4,ens13,29,classroom,S3,tutorial,Physique 1
+122,S3-M5,ens14,22,classroom,S3,tutorial,Physique 1
+123,S4-G1,ens5,79,classroom,S4,lecture,Algèbre 3
+124,S4-G1,ens5,35,classroom,S4,tutorial,Algèbre 3
+125,S4-G1,ens6,75,classroom,S4,lecture,Analyse 3
+126,S4-G1,ens7,70,classroom,S4,lecture,Analyse 3
+127,S4-G1,ens8,28,classroom,S4,tutorial,Analyse 3
+128,S4-G1,ens78,118,classroom,S4,lecture,Introduction à la topologie
+129,S4-G1,ens78,90,classroom,S4,lecture,Introduction à la topologie
+130,S4-G1,ens78,15,classroom,S4,tutorial,Introduction à la topologie
+131,S4-G1,ens74,78,classroom,S4,lecture,Analyse Numérique 1
+132,S4-G1,ens74,17,classroom,S4,tutorial,Analyse Numérique 1
+133,S4-G1,ens75,24,lab,S4,lab,Analyse Numérique 1
+134,S4-G1,ens18,101,classroom,S4,lecture,Logique Mathématique
+135,S4-G1,ens18,30,classroom,S4,tutorial,Logique Mathématique
+136,S4-G1,ens27,94,classroom,S4,lecture,Outils de Programmation 2
+137,S4-G1,ens27,28,lab,S4,lab,Outils de Programmation 2
+138,S4-G1,ens52,80,classroom,S4,lecture,Histoire des Mathématiques
+139,S5-G1;S5-G2;S5-G3;S5-G4;S5-G5;S5-G6,ens3,60,classroom,S5,lecture,Architecture des ordinateurs
+140,S5-G1,ens3,24,classroom,S5,tutorial,Architecture des ordinateurs
+141,S5-G2,ens3,24,classroom,S5,tutorial,Architecture des ordinateurs
+142,S5-G3,ens4,21,classroom,S5,tutorial,Architecture des ordinateurs
+143,S5-G4,ens4,24,classroom,S5,tutorial,Architecture des ordinateurs
+144,S5-G5,ens4,17,classroom,S5,tutorial,Architecture des ordinateurs
+145,S5-G6,ens4,25,classroom,S5,tutorial,Architecture des ordinateurs
+146,S5-G1,ens55,32,lab,S5,lab,Architecture des ordinateurs
+147,S5-G2,ens55,35,lab,S5,lab,Architecture des ordinateurs
+148,S5-G3,ens47,17,lab,S5,lab,Architecture des ordinateurs
+149,S5-G4,ens48,20,lab,S5,lab,Architecture des ordinateurs
+150,S5-G5,ens49,22,lab,S5,lab,Architecture des ordinateurs
+151,S5-G6,ens55,22,lab,S5,lab,Architecture des ordinateurs
+152,S5-G1;S5-G2;S5-G3;S5-G4;S5-G5;S5-G6,ens42,96,classroom,S5,lecture,Algorithmique et structure de données 3
+153,S5-G1;S5-G2;S5-G3;S5-G4;S5-G5;S5-G6,ens42,109,classroom,S5,lecture,Algorithmique et structure de données 3
+154,S5-G1,ens42,29,classroom,S5,tutorial,Algorithmique et structure de données 3
+155,S5-G2,ens43,30,classroom,S5,tutorial,Algorithmique et structure de données 3
+156,S5-G3,ens43,34,classroom,S5,tutorial,Algorithmique et structure de données 3
+157,S5-G4,ens43,29,classroom,S5,tutorial,Algorithmique et structure de données 3
+158,S5-G5,ens44,29,classroom,S5,tutorial,Algorithmique et structure de données 3
+159,S5-G6,ens45,22,classroom,S5,tutorial,Algorithmique et structure de données 3
+160,S5-G1,ens9,23,lab,S5,lab,Algorithmique et structure de données 3
+161,S5-G2,ens9,28,lab,S5,lab,Algorithmique et structure de données 3
+162,S5-G3,ens10,25,lab,S5,lab,Algorithmique et structure de données 3
+163,S5-G4,ens10,17,lab,S5,lab,Algorithmique et structure de données 3
+164,S5-G5,ens10,18,lab,S5,lab,Algorithmique et structure de données 3
+165,S5-G6,ens11,25,lab,S5,lab,Algorithmique et structure de données 3
+166,S5-G1;S5-G2;S5-G3;S5-G4;S5-G5;S5-G6,ens81,93,classroom,S5,lecture,Théorie des graphes
+167,S5-G1,ens81,26,classroom,S5,tutorial,Théorie des graphes
+168,S5-G2,ens81,28,classroom,S5,tutorial,Théorie des graphes
+169,S5-G3,ens81,29,classroom,S5,tutorial,Théorie des graphes
+170,S5-G4,ens81,27,classroom,S5,tutorial,Théorie des graphes
+171,S6-G1,ens33,111,classroom,S6,lecture,Graphes et modélisation
+172,S6-G1,ens28,26,classroom,S6,tutorial,Optimisation combinatoire
+173,S6-G1,ens28,24,classroom,S6,tutorial,Optimisation combinatoire
+174,S6-G1,ens28,78,classroom,S6,lecture,Optimisation combinatoire
+175,S6-G1,ens17,106,classroom,S6,lecture,Complément de recherche opérationnelle
+176,S6-G1,ens17,25,classroom,S6,tutorial,Complément de recherche opérationnelle
+177,S6-G1,ens72,68,classroom,S6,lecture,Simulation statistique
+178,S6-G1,ens72,27,classroom,S6,tutorial,Simulation statistique
+179,S6-G1,ens70,117,classroom,S6,lecture,Ordonnancement
+180,S6-G1,ens71,19,classroom,S6,tutorial,Ordonnancement
+181,S6-G1,ens35,25,lab,S6,lab,Datamining
+182,S6-G1,ens73,119,classroom,S6,lecture,Gestion d'entreprise
+183,S6-G1,ens67,67,classroom,S6,lecture,Anglais 2
+184,S7-G1,ens81,29,classroom,S7,tutorial,Recherche d'informations et text mining
+185,S7-G1,ens81,21,classroom,S7,tutorial,Recherche d'informations et text mining
+186,S7-G1,ens65,54,classroom,S7,lecture,Gestion des projets informatiques
+187,S7-G1,ens66,110,classroom,S7,lecture,Gestion des projets informatiques
+188,S7-G1,ens82,114,classroom,S7,lecture,Sécurité des application web
+189,S7-G1,ens17,89,classroom,S7,lecture,Méta-heuristiques et algorithmes évolutionnaires
+190,S7-G1,ens17,34,classroom,S7,tutorial,Méta-heuristiques et algorithmes évolutionnaires
+191,S7-G1,ens82,71,classroom,S7,lecture,Ingénierie des Modèles
+192,S7-G1,ens82,19,classroom,S7,tutorial,Ingénierie des Modèles
+193,S7-G1,ens41,108,classroom,S7,lecture,Linux: administration système et les services réseau
+194,S7-G1,ens41,27,classroom,S7,tutorial,Linux: administration système et les services réseau
+195,S7-G1,ens75,51,classroom,S7,lecture,Rédaction des articles scientifiques
+196,S8-G1,ens76,75,classroom,S8,lecture,Deep Learning
+197,S8-G1,ens76,20,classroom,S8,tutorial,Deep Learning
+198,S8-G1,ens81,61,classroom,S8,lecture,Recherche d'information
+199,S8-G1,ens81,33,classroom,S8,tutorial,Recherche d'information
+200,S8-G1,ens24,63,classroom,S8,lecture,Traitement automatique de la Langue avancé
+201,S8-G1,ens24,25,classroom,S8,tutorial,Traitement automatique de la Langue avancé
+202,S8-G1,ens39,105,classroom,S8,lecture,Vision artificielle avancée
+203,S8-G1,ens39,26,classroom,S8,tutorial,Vision artificielle avancée
+204,S8-G1,ens57,119,classroom,S8,lecture,Bio-Informatique
+205,S8-G1,ens33,33,classroom,S8,tutorial,Bio-Informatique
+206,S8-G1,ens15,85,classroom,S8,lecture,Robotique
+207,S8-G1,ens77,89,classroom,S8,lecture,Rédaction de mémoires et d’articles scientifiques
+208,S8-G1,ens77,90,classroom,S8,lecture,Ethique académique

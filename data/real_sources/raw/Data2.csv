@@ -1,0 +1,209 @@
+Module,Type,Section,Groupe,id,Enseignant
+Analyse 1,course,Section1,*,1,ens29
+Analyse 1,course,Section2,*,2,ens29
+Analyse 1,course,Section3,*,3,ens16
+Analyse 1,dw,Section1,I1,4,ens30
+Analyse 1,dw,Section1,I2,5,ens31
+Analyse 1,dw,Section1,I3,6,ens17
+Analyse 1,dw,Section1,I4,7,ens19
+Analyse 1,dw,Section1,I5,8,ens18
+Analyse 1,dw,Section1,I6,9,ens19
+Analyse 1,dw,Section2,I7,10,ens52
+Analyse 1,dw,Section2,I8,11,ens68
+Analyse 1,dw,Section2,I9,12,ens26
+Analyse 1,dw,Section2,I10,13,ens18
+Analyse 1,dw,Section2,I11,14,ens75
+Analyse 1,dw,Section2,I12,15,ens52
+Analyse 1,dw,Section3,M1,16,ens26
+Analyse 1,dw,Section3,M2,17,ens20
+Analyse 1,dw,Section3,M3,18,ens32
+Analyse 1,dw,Section3,M4,19,ens17
+Analyse 1,dw,Section3,M5,20,ens78
+Algèbre 1,course,Section1,*,21,ens55
+Algèbre 1,course,Section2,*,22,ens55
+Algèbre 1,course,Section3,*,23,ens72
+Algèbre 1,dw,Section1,I1,24,ens56
+Algèbre 1,dw,Section1,I2,25,ens56
+Algèbre 1,dw,Section1,I3,26,ens67
+Algèbre 1,dw,Section1,I4,27,ens36
+Algèbre 1,dw,Section1,I5,28,ens68
+Algèbre 1,dw,Section1,I6,29,ens67
+Algèbre 1,dw,Section2,I7,30,ens69
+Algèbre 1,dw,Section2,I8,31,ens25
+Algèbre 1,dw,Section2,I9,32,ens57
+Algèbre 1,dw,Section2,I10,33,ens67
+Algèbre 1,dw,Section2,I11,34,ens67
+Algèbre 1,dw,Section2,I12,35,ens67
+Algèbre 1,dw,Section3,M1,36,ens69
+Algèbre 1,dw,Section3,M2,37,ens70
+Algèbre 1,dw,Section3,M3,38,ens17
+Algèbre 1,dw,Section3,M4,39,ens18
+Algorithmique et structure de données 1,course,section1,*,40,ens40
+Algorithmique et structure de données 1,course,section2,*,41,ens1
+Algorithmique et structure de données 1,course,section3,*,42,ens64
+Algorithmique et structure de données 1,dw,section1,I1,43,ens50
+Algorithmique et structure de données 1,dw,section1,I2,44,ens55
+Algorithmique et structure de données 1,dw,section1,I3,45,ens62
+Algorithmique et structure de données 1,dw,section1,I4,46,ens62
+Algorithmique et structure de données 1,dw,section1,I5,47,ens21
+Algorithmique et structure de données 1,dw,section1,I6,48,ens6
+Algorithmique et structure de données 1,dw,section2,I7,49,ens21
+Algorithmique et structure de données 1,dw,section2,I8,50,ens62
+Algorithmique et structure de données 1,dw,section2,I9,51,ens22
+Algorithmique et structure de données 1,dw,section2,I10,52,ens22
+Algorithmique et structure de données 1,dw,section2,I11,53,ens82
+Algorithmique et structure de données 1,dw,section2,I12,54,ens82
+Algorithmique et structure de données 1,dw,section3,M1,55,ens6
+Algorithmique et structure de données 1,dw,section3,M2,56,ens50
+Algorithmique et structure de données 1,dw,section3,M3,57,ens6
+Algorithmique et structure de données 1,dw,section3,M4,58,ens22
+Algorithmique et structure de données 1,dw,section3,M5,59,ens23
+Algorithmique et structure de données 1,pw,section1,I1,60,ens51
+Algorithmique et structure de données 1,pw,section1,I2,61,ens67
+Algorithmique et structure de données 1,pw,section1,I3,62,ens5
+Algorithmique et structure de données 1,pw,section1,I4,63,ens5
+Algorithmique et structure de données 1,pw,section1,I5,64,ens34
+Algorithmique et structure de données 1,pw,section1,I6,65,ens80
+Algorithmique et structure de données 1,pw,section2,I7,66,ens34
+Algorithmique et structure de données 1,pw,section2,I8,67,ens34
+Algorithmique et structure de données 1,pw,section2,I9,68,ens51
+Algorithmique et structure de données 1,pw,section2,I10,69,ens5
+Algorithmique et structure de données 1,pw,section2,I11,70,ens67
+Algorithmique et structure de données 1,pw,section2,I12,71,ens67
+Algorithmique et structure de données 1,pw,section3,M1,72,ens67
+Algorithmique et structure de données 1,pw,section3,M2,73,ens35
+Algorithmique et structure de données 1,pw,section3,M3,74,ens80
+Algorithmique et structure de données 1,pw,section3,M4,75,ens67
+Algorithmique et structure de données 1,pw,section3,M5,76,ens5
+Structure machine 1,course,Section1,*,77,ens58
+Structure machine 1,course,Section2,*,78,ens58
+Structure machine 1,course,Section3,*,79,ens59
+Structure machine 1,dw,Section1,I1,80,ens2
+Structure machine 1,dw,Section1,I2,81,ens59
+Structure machine 1,dw,Section1,I3,82,ens60
+Structure machine 1,dw,Section1,I4,83,ens6
+Structure machine 1,dw,Section1,I5,84,ens60
+Structure machine 1,dw,Section1,I6,85,ens61
+Structure machine 1,dw,Section2,I7,86,ens6
+Structure machine 1,dw,Section2,I8,87,ens2
+Structure machine 1,dw,Section2,I9,88,ens37
+Structure machine 1,dw,Section2,I10,89,ens61
+Structure machine 1,dw,Section2,I11,90,ens62
+Structure machine 1,dw,Section2,I12,91,ens62
+Structure machine 1,dw,Section3,M1,92,ens62
+Structure machine 1,dw,Section3,M2,93,ens3
+Structure machine 1,dw,Section3,M3,94,ens38
+Structure machine 1,dw,Section3,M4,95,ens53
+Structure machine 1,dw,Section3,M5,96,ens54
+Terminologie Scientifique et expression écrite,course,Section1,*,97,ens79
+Terminologie Scientifique et expression écrite,course,Section2,*,98,ens79
+Terminologie Scientifique et expression écrite,course,Section3,*,99,ens80
+Langue étrangère 1,course,Section1,*,100,ens11
+Langue étrangère 1,course,Section2,*,101,ens11
+Langue étrangère 1,course,Section3,*,102,ens12
+Physique 1,course,Section1,*,103,ens67
+Physique 1,course,Section2,*,104,ens67
+Physique 1,course,Section3,*,105,ens12
+Physique 1,dw,Section1,I1,106,ens36
+Physique 1,dw,Section1,I2,107,ens73
+Physique 1,dw,Section1,I3,108,ens73
+Physique 1,dw,Section1,I4,109,ens1
+Physique 1,dw,Section1,I5,110,ens17
+Physique 1,dw,Section1,I6,111,ens45
+Physique 1,dw,Section2,I7,112,ens46
+Physique 1,dw,Section2,I8,113,ens18
+Physique 1,dw,Section2,I9,114,ens36
+Physique 1,dw,Section2,I10,115,ens63
+Physique 1,dw,Section2,I11,116,ens18
+Physique 1,dw,Section2,I12,117,ens2
+Physique 1,dw,Section3,M1,118,ens12
+Physique 1,dw,Section3,M2,119,ens12
+Physique 1,dw,Section3,M3,120,ens13
+Physique 1,dw,Section3,M4,121,ens13
+Physique 1,dw,Section3,M5,122,ens14
+Algèbre 3,course,Section4,*,123,ens5
+Algèbre 3,dw,Section4,G1,124,ens5
+Analyse 3,course,Section4,*,125,ens6
+Analyse 3,course,Section4,*,126,ens7
+Analyse 3,dw,Section4,G1,127,ens8
+Introduction à la topologie,course,Section4,*,128,ens78
+Introduction à la topologie,course,Section4,*,129,ens78
+Introduction à la topologie,dw,Section4,G1,130,ens78
+Analyse Numérique 1,course,Section4,*,131,ens74
+Analyse Numérique 1,dw,Section4,G1,132,ens74
+Analyse Numérique 1,pw,Section4,G1,133,ens75
+Logique Mathématique,course,Section4,*,134,ens18
+Logique Mathématique,dw,Section4,G1,135,ens18
+Outils de Programmation 2,course,Section4,*,136,ens27
+Outils de Programmation 2,pw,Section4,G1,137,ens27
+Histoire des Mathématiques,course,Section4,*,138,ens52
+Architecture des ordinateurs,course,Section5,*,139,ens3
+Architecture des ordinateurs,dw,Section5,G1,140,ens3
+Architecture des ordinateurs,dw,Section5,G2,141,ens3
+Architecture des ordinateurs,dw,Section5,G3,142,ens4
+Architecture des ordinateurs,dw,Section5,G4,143,ens4
+Architecture des ordinateurs,dw,Section5,G5,144,ens4
+Architecture des ordinateurs,dw,Section5,G6,145,ens4
+Architecture des ordinateurs,pw,Section5,G1,146,ens55
+Architecture des ordinateurs,pw,Section5,G2,147,ens55
+Architecture des ordinateurs,pw,Section5,G3,148,ens47
+Architecture des ordinateurs,pw,Section5,G4,149,ens48
+Architecture des ordinateurs,pw,Section5,G5,150,ens49
+Architecture des ordinateurs,pw,Section5,G6,151,ens55
+Algorithmique et structure de données 3,course,Section5,*,152,ens42
+Algorithmique et structure de données 3,course,Section5,*,153,ens42
+Algorithmique et structure de données 3,dw,Section5,G1,154,ens42
+Algorithmique et structure de données 3,dw,Section5,G2,155,ens43
+Algorithmique et structure de données 3,dw,Section5,G3,156,ens43
+Algorithmique et structure de données 3,dw,Section5,G4,157,ens43
+Algorithmique et structure de données 3,dw,Section5,G5,158,ens44
+Algorithmique et structure de données 3,dw,Section5,G6,159,ens45
+Algorithmique et structure de données 3,pw,Section5,G1,160,ens9
+Algorithmique et structure de données 3,pw,Section5,G2,161,ens9
+Algorithmique et structure de données 3,pw,Section5,G3,162,ens10
+Algorithmique et structure de données 3,pw,Section5,G4,163,ens10
+Algorithmique et structure de données 3,pw,Section5,G5,164,ens10
+Algorithmique et structure de données 3,pw,Section5,G6,165,ens11
+Théorie des graphes,course,Section5,*,166,ens81
+Théorie des graphes,dw,Section5,G1,167,ens81
+Théorie des graphes,dw,Section5,G2,168,ens81
+Théorie des graphes,dw,Section5,G3,169,ens81
+Théorie des graphes,dw,Section5,G4,170,ens81
+Graphes et modélisation,course,Section6,*,171,ens33
+Optimisation combinatoire,dw,Section6,G1,172,ens28
+Optimisation combinatoire,dw,Section6,G1,173,ens28
+Optimisation combinatoire,course,Section6,*,174,ens28
+Complément de recherche opérationnelle,course,Section6,*,175,ens17
+Complément de recherche opérationnelle,dw,Section6,G1,176,ens17
+Simulation statistique,course,Section6,*,177,ens72
+Simulation statistique,dw,Section6,G1,178,ens72
+Ordonnancement,course,Section6,*,179,ens70
+Ordonnancement,dw,Section6,G1,180,ens71
+Datamining,pw,Section6,G1,181,ens35
+Gestion d'entreprise,course,Section6,*,182,ens73
+Anglais 2,course,Section6,*,183,ens67
+Recherche d'informations et text mining,dw,Section7,G1,184,ens81
+Recherche d'informations et text mining,dw,Section7,G1,185,ens81
+Gestion des projets informatiques,course,Section7,*,186,ens65
+Gestion des projets informatiques,course,Section7,*,187,ens66
+Sécurité des application web,course,Section7,*,188,ens82
+Méta-heuristiques et algorithmes évolutionnaires,course,Section7,*,189,ens17
+Méta-heuristiques et algorithmes évolutionnaires,dw,Section7,G1,190,ens17
+Ingénierie des Modèles,course,Section7,*,191,ens82
+Ingénierie des Modèles,dw,Section7,G1,192,ens82
+Linux: administration système et les services réseau,course,Section7,*,193,ens41
+Linux: administration système et les services réseau,dw,Section7,G1,194,ens41
+Rédaction des articles scientifiques,course,Section7,*,195,ens75
+Deep Learning,course,Section8,*,196,ens76
+Deep Learning,dw,Section8,G1,197,ens76
+Recherche d'information,course,Section8,*,198,ens81
+Recherche d'information,dw,Section8,G1,199,ens81
+Traitement automatique de la Langue avancé,course,Section8,*,200,ens24
+Traitement automatique de la Langue avancé,dw,Section8,G1,201,ens24
+Vision artificielle avancée,course,Section8,*,202,ens39
+Vision artificielle avancée,dw,Section8,G1,203,ens39
+Bio-Informatique,course,Section8,*,204,ens57
+Bio-Informatique,dw,Section8,G1,205,ens33
+Robotique,course,Section8,*,206,ens15
+Rédaction de mémoires et d’articles scientifiques,course,Section8,*,207,ens77
+Ethique académique,course,Section8,*,208,ens77
