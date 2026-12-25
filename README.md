@@ -46,7 +46,6 @@ AV-FGA is the control of FP-FGA (same code, relaxed solution replaced by the ava
 
 | Folder | Content |
 | --- | --- |
-| `article/` | LaTeX source of the article (`main.tex` with `sections/`), its tables and figures, and the tool that writes the tables from the output files (`tools/build_tables.py`); see `article/README_LATEX.md` |
 | `supplementary/` | `Supplementary_Material.pdf` (Sections S1 to S3: experimental design details, files and commands, tuned parameters and classifier metrics) with its LaTeX source |
 | `literature/` | `Literature_search_and_reading_log.pdf`: for each reference, what was read and what was not (with its LaTeX source) |
 | `code/build_real_tables.py` | reads `data/real_sources/raw/Data1.csv` and `Data2.csv` and writes `sessions.csv`, `rooms.csv`, `availability.csv` and `PROVENANCE.txt` of D1, D2 and D3 |
