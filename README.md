@@ -91,17 +91,6 @@ study are in `outputs/out_study` and `outputs/article_outputs`. To check them wi
 `--dest` set to a new folder). `build_real_tables.py` and `--selftest` were re-run on this package: the nine CSV files
 (and the three `PROVENANCE.txt`) are reproduced byte for byte and the self-test passes.
 
-The LaTeX tables of the article and of the supplementary material are written from the output files by
-
-```
-python article/tools/build_tables.py --md outputs/article_outputs/article_tables.md --verify outputs/out_study/verify_propositions.json --out article/tables
-```
-
-which reproduces the files in `article/tables/` byte for byte; the same command also writes `tab_tuned.tex` and
-`tab_clf.tex`, which are the two tables of Section S3 and are kept in `supplementary/tables/`.
-
-Compile the article with three runs of `pdflatex main.tex` in `article/` (37 pages) and the supplementary material in
-`supplementary/` (4 pages).
 
 ## Using other timetables
 
